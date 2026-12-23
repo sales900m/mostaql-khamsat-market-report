@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sales900m.github.io/mostaql-khamsat-market-report/sitemap.xml
