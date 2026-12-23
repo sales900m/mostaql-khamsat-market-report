@@ -31,7 +31,7 @@ h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:16px 0 10px;max-width:
 nav.toc{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 nav.toc .wrap{display:flex;gap:6px;overflow:auto;padding-top:10px;padding-bottom:10px;white-space:nowrap}
 nav.toc a{color:var(--ink);font-weight:700;font-size:15px;padding:6px 12px;border-radius:99px}nav.toc a:hover{background:#e8f1fa;text-decoration:none}
-section{padding:44px 0 8px}h2{font-size:clamp(24px,3.6vw,34px);color:var(--ink);margin:0 0 8px;line-height:1.5}
+section{padding:44px 0 8px;scroll-margin-top:76px}h2{font-size:clamp(24px,3.6vw,34px);color:var(--ink);margin:0 0 8px;line-height:1.5}
 h2 .no{color:var(--amber);font-size:.75em;margin-left:8px}.sub{color:var(--mut);margin:0 0 22px;max-width:920px}
 .grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 16px rgba(11,42,74,.05)}
@@ -44,7 +44,7 @@ th{background:var(--ink);color:#fff;text-align:right;padding:12px 14px;cursor:po
 td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}tr:nth-child(even) td{background:#f8fbfe}
 .tbl{overflow:auto;border:1px solid var(--line);border-radius:14px}
 .pill{display:inline-block;padding:1px 10px;border-radius:99px;font-size:13px;font-weight:800}.p-hi{background:#e2f5ef;color:#06755f}.p-mid{background:#fff2d9;color:#8a5a00}.p-lo{background:#fde7e7;color:#a12c2c}
-figure{margin:0}figure img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+figure{margin:0}figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:14px;border:1px solid var(--line);display:block}
 figcaption{color:var(--mut);font-size:14.5px;margin-top:10px}
 .note{background:#fff8ea;border:1px solid #f3d9a4;border-right:6px solid var(--amber);border-radius:12px;padding:16px 18px;margin:18px 0}
 .warn{background:#fdf0f0;border-color:#f2c4c4;border-right-color:var(--red)}
